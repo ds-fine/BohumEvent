@@ -1,0 +1,793 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>2027 정미년 새해맞이 교보생명 고객 감사 이벤트</title>
+    <style>
+        @import url('https://cdn.jsdelivr.net/gh/orioncactus/pretendard/dist/web/static/pretendard.css');
+        @import url('https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@700&display=swap');
+
+        :root {
+            --bg-hanji: #F4EDE2;
+            --card-bg: #FFFDF8;
+            --card-soft: #FAF4EA;
+            --border-warm: #E2D5C1;
+            --text-dark: #2E241E;
+            --text-sub: #5D4E44;
+            --accent-terracotta: #B85738;
+            --accent-terracotta-dark: #974227;
+            --medal-gold: #E6C15A;
+            --medal-gold-light: #FBF1CD;
+            --medal-blue: #90AEC2;
+            --medal-blue-light: #E7F0F5;
+            --medal-bronze: #C9916E;
+            --medal-bronze-light: #F4E6DC;
+            --kyobo-navy: #1E3246;
+            --kyobo-navy-dark: #132231;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Pretendard', 'Noto Sans KR', sans-serif;
+        }
+
+        body {
+            background-color: var(--bg-hanji);
+            background-image:
+                radial-gradient(rgba(184, 87, 56, 0.04) 1px, transparent 1px),
+                radial-gradient(rgba(144, 174, 194, 0.05) 1px, transparent 1px);
+            background-size: 28px 28px;
+            background-position: 0 0, 14px 14px;
+            color: var(--text-dark);
+            line-height: 1.6;
+            padding: 18px 14px 40px;
+        }
+
+        .container {
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        .jogakbo-strip {
+            display: grid;
+            grid-template-columns: 2fr 1fr 1.5fr 1fr 2fr;
+            height: 7px;
+            width: 100%;
+        }
+        .jogakbo-strip span:nth-child(1) { background: #C26444; }
+        .jogakbo-strip span:nth-child(2) { background: #E3BC5A; }
+        .jogakbo-strip span:nth-child(3) { background: #3E5975; }
+        .jogakbo-strip span:nth-child(4) { background: #D8A48F; }
+        .jogakbo-strip span:nth-child(5) { background: #6B8B7B; }
+
+        header {
+            background: linear-gradient(180deg, #FFFBF3 0%, #F7EFE2 100%);
+            border: 1.5px solid var(--border-warm);
+            border-radius: 20px;
+            overflow: hidden;
+            text-align: center;
+            box-shadow: 0 8px 24px rgba(74, 53, 35, 0.08);
+        }
+
+        .header-inner {
+            padding: 32px 20px 26px;
+        }
+
+        .year-badge {
+            display: inline-block;
+            background: #EFE4D2;
+            color: #4A392C;
+            border: 1px solid #D9C8AE;
+            padding: 5px 16px;
+            border-radius: 999px;
+            font-size: 0.85rem;
+            font-weight: 700;
+            letter-spacing: -0.2px;
+            margin-bottom: 14px;
+        }
+
+        .hero-icon {
+            font-size: 2.6rem;
+            line-height: 1.1;
+            margin-bottom: 6px;
+        }
+
+        header h1 {
+            font-family: 'Gowun Batang', 'Pretendard', serif;
+            font-size: 2.25rem;
+            font-weight: 700;
+            color: var(--text-dark);
+            letter-spacing: -1px;
+            line-height: 1.25;
+            margin-bottom: 8px;
+        }
+
+        .sub-header {
+            font-size: 1.02rem;
+            font-weight: 700;
+            color: var(--accent-terracotta);
+            margin-bottom: 16px;
+        }
+
+        .greeting-text {
+            font-size: 0.92rem;
+            color: var(--text-sub);
+            line-height: 1.65;
+            background: rgba(255, 255, 255, 0.65);
+            border-radius: 12px;
+            padding: 14px 16px;
+            border: 1px dashed #DFD0BA;
+            word-break: keep-all;
+        }
+
+        .card {
+            background: var(--card-bg);
+            border-radius: 18px;
+            padding: 22px 20px;
+            margin-top: 18px;
+            box-shadow: 0 5px 16px rgba(74, 53, 35, 0.06);
+            border: 1.5px solid var(--border-warm);
+        }
+
+        .section-title {
+            font-size: 1.12rem;
+            font-weight: 800;
+            color: var(--text-dark);
+            margin-bottom: 14px;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            padding-bottom: 8px;
+            border-bottom: 1.5px solid #EFE5D6;
+        }
+
+        .section-title.center {
+            justify-content: center;
+            border-bottom: none;
+            padding-bottom: 0;
+            margin-bottom: 16px;
+        }
+
+        .prize-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 10px;
+        }
+
+        .prize-item {
+            border-radius: 14px;
+            padding: 16px 8px 14px;
+            text-align: center;
+            border: 1.5px solid transparent;
+        }
+
+        .prize-item.rank-1 { background: var(--medal-gold-light); border-color: var(--medal-gold); }
+        .prize-item.rank-2 { background: var(--medal-blue-light); border-color: var(--medal-blue); }
+        .prize-item.rank-3 { background: var(--medal-bronze-light); border-color: var(--medal-bronze); }
+
+        .medal {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 44px;
+            height: 44px;
+            border-radius: 50%;
+            font-size: 0.9rem;
+            font-weight: 800;
+            color: #fff;
+            margin-bottom: 8px;
+            box-shadow: 0 3px 8px rgba(0, 0, 0, 0.12);
+        }
+
+        .rank-1 .medal { background: #C89B2B; }
+        .rank-2 .medal { background: #5D829B; }
+        .rank-3 .medal { background: #B0724E; }
+
+        .prize-label {
+            font-size: 0.78rem;
+            font-weight: 600;
+            color: var(--text-sub);
+            margin-bottom: 2px;
+        }
+
+        .prize-amount {
+            font-size: 1.15rem;
+            font-weight: 800;
+            color: var(--text-dark);
+            letter-spacing: -0.3px;
+        }
+
+        .gift-banner {
+            background: var(--accent-terracotta);
+            color: #fff;
+            font-weight: 800;
+            font-size: 1.02rem;
+            padding: 9px 16px;
+            border-radius: 10px;
+            text-align: center;
+            margin-bottom: 14px;
+            letter-spacing: -0.3px;
+        }
+
+        .gift-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 10px;
+        }
+
+        .gift-item {
+            background: var(--card-soft);
+            border: 1px solid #E5D7C3;
+            border-radius: 12px;
+            padding: 14px 10px;
+            text-align: center;
+        }
+
+        .gift-emoji {
+            font-size: 1.8rem;
+            line-height: 1.2;
+            margin-bottom: 4px;
+        }
+
+        .gift-name {
+            font-size: 0.92rem;
+            font-weight: 700;
+            color: var(--text-dark);
+            word-break: keep-all;
+        }
+
+        .step-list {
+            list-style: none;
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+        }
+
+        .step-list li {
+            background: var(--card-soft);
+            border: 1px solid #E8DBC8;
+            border-radius: 10px;
+            padding: 10px 14px;
+            font-size: 0.92rem;
+            font-weight: 600;
+            color: var(--text-dark);
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .step-num {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 24px;
+            height: 24px;
+            border-radius: 50%;
+            background: var(--accent-terracotta);
+            color: #fff;
+            font-size: 0.8rem;
+            font-weight: 800;
+            flex-shrink: 0;
+        }
+
+        .form-group { margin-bottom: 15px; }
+
+        .form-group label {
+            display: block;
+            font-weight: 700;
+            margin-bottom: 6px;
+            font-size: 0.9rem;
+            color: var(--text-dark);
+        }
+
+        .required-badge {
+            background: var(--accent-terracotta);
+            color: #fff;
+            font-size: 0.7rem;
+            font-weight: 700;
+            padding: 2px 6px;
+            border-radius: 4px;
+            margin-left: 4px;
+            vertical-align: middle;
+        }
+
+        .info-input {
+            width: 100%;
+            padding: 12px 14px;
+            border: 1.5px solid #DDD0BC;
+            border-radius: 10px;
+            font-size: 0.95rem;
+            color: var(--text-dark);
+            background-color: #FFFFFF;
+            outline: none;
+            transition: border-color 0.2s, box-shadow 0.2s;
+        }
+
+        .info-input:focus {
+            border-color: var(--accent-terracotta);
+            box-shadow: 0 0 0 3px rgba(184, 87, 56, 0.14);
+        }
+
+        .upload-hint {
+            font-size: 0.8rem;
+            color: var(--text-sub);
+            margin-bottom: 8px;
+        }
+
+        .file-dummy {
+            width: 100%;
+            padding: 24px 16px;
+            background: #FCF7EE;
+            border: 2px dashed #C8A984;
+            border-radius: 12px;
+            text-align: center;
+            cursor: pointer;
+            transition: all 0.2s ease;
+        }
+
+        .file-dummy:hover {
+            border-color: var(--accent-terracotta);
+            background: #FAF0E2;
+        }
+
+        #upload-text {
+            color: var(--text-sub);
+            font-size: 0.92rem;
+            font-weight: 600;
+        }
+
+        #photo-preview {
+            max-width: 100%;
+            max-height: 220px;
+            border-radius: 8px;
+            display: none;
+            margin: 12px auto 0;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.12);
+        }
+
+        #photo-change-hint {
+            display: none;
+            margin-top: 8px;
+            font-size: 0.78rem;
+            color: var(--accent-terracotta);
+            font-weight: 600;
+        }
+
+        .privacy-box {
+            background: var(--card-soft);
+            border: 1px solid #E2D5C1;
+            border-radius: 10px;
+            padding: 13px;
+            margin: 16px 0 14px;
+        }
+
+        .privacy-terms {
+            font-size: 0.78rem;
+            color: var(--text-sub);
+            height: 86px;
+            overflow-y: auto;
+            background: #fff;
+            padding: 10px;
+            border: 1px solid #E5D9C8;
+            border-radius: 6px;
+            margin-bottom: 10px;
+            line-height: 1.5;
+        }
+
+        .privacy-check-label {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            font-size: 0.88rem;
+            font-weight: 700;
+            color: var(--text-dark);
+            cursor: pointer;
+        }
+
+        .privacy-check-label input[type="checkbox"] {
+            width: 18px;
+            height: 18px;
+            accent-color: var(--accent-terracotta);
+            cursor: pointer;
+            flex-shrink: 0;
+        }
+
+        .btn-submit {
+            background: var(--accent-terracotta);
+            color: #fff;
+            border: none;
+            padding: 16px;
+            font-size: 1.05rem;
+            font-weight: 800;
+            border-radius: 12px;
+            cursor: pointer;
+            width: 100%;
+            transition: background 0.2s;
+            box-shadow: 0 4px 12px rgba(184, 87, 56, 0.25);
+        }
+
+        .btn-submit:hover { background: var(--accent-terracotta-dark); }
+        .btn-submit:disabled { background: #BFB5A8; cursor: not-allowed; box-shadow: none; }
+
+        .btn-search {
+            background: var(--kyobo-navy);
+            color: #fff;
+            border: none;
+            padding: 13px;
+            font-size: 0.96rem;
+            font-weight: 700;
+            border-radius: 10px;
+            cursor: pointer;
+            width: 100%;
+            margin-top: 4px;
+            transition: background 0.2s;
+        }
+
+        .btn-search:hover { background: var(--kyobo-navy-dark); }
+
+        .event-meta {
+            background: #EFE7D8;
+            border: 1px solid #DCCBB2;
+            border-radius: 14px;
+            padding: 14px 18px;
+            margin-top: 18px;
+            font-size: 0.86rem;
+            color: var(--text-dark);
+            line-height: 1.75;
+        }
+
+        .event-meta strong { color: var(--accent-terracotta-dark); }
+
+        .loading-overlay {
+            display: none;
+            position: fixed;
+            inset: 0;
+            background: rgba(30, 22, 16, 0.45);
+            z-index: 10000;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .loading-box {
+            background: #fff;
+            padding: 22px 38px;
+            border-radius: 14px;
+            font-weight: 700;
+            font-size: 1.05rem;
+            color: var(--text-dark);
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.18);
+        }
+
+        footer {
+            text-align: center;
+            padding: 24px 10px 8px;
+            color: #6B5C50;
+        }
+
+        footer .org-name {
+            font-size: 0.98rem;
+            font-weight: 800;
+            color: var(--text-dark);
+            margin-bottom: 4px;
+        }
+
+        footer .copyright {
+            font-size: 0.78rem;
+            color: #8A7A6C;
+        }
+
+        @media (max-width: 420px) {
+            header h1 { font-size: 1.9rem; }
+            .prize-grid { gap: 7px; }
+            .prize-item { padding: 14px 4px; }
+            .prize-amount { font-size: 1.02rem; }
+            .gift-name { font-size: 0.85rem; }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <header>
+            <div class="jogakbo-strip">
+                <span></span><span></span><span></span><span></span><span></span>
+            </div>
+            <div class="header-inner">
+                <div class="year-badge">2027 정미년(丁未年) 새해맞이 특별 이벤트</div>
+                <div class="hero-icon">🐑</div>
+                <h1>새해 복<br>많이 받으세요!</h1>
+                <div class="sub-header">교보생명과 함께하는 새해 고객 감사 이벤트</div>
+                <div class="greeting-text">
+                    올 한 해 변함없는 신뢰와 성원에 깊이 감사드립니다.<br>
+                    2027년 양의 해를 맞아, 따뜻한 새해 인사와 함께<br>
+                    소중한 고객님을 위한 특별 경품 추첨 이벤트를 준비했습니다.<br>
+                    아래에서 간편하게 참여하시고, 풍성한 새해 행운의 주인공이 되어보세요!
+                </div>
+            </div>
+            <div class="jogakbo-strip">
+                <span></span><span></span><span></span><span></span><span></span>
+            </div>
+        </header>
+
+        <section class="card">
+            <div class="section-title center">🎁 새해 행운의 추첨 경품</div>
+            <div class="prize-grid">
+                <div class="prize-item rank-1">
+                    <div class="medal">1등</div>
+                    <div class="prize-label">백화점 상품권</div>
+                    <div class="prize-amount">30만 원</div>
+                </div>
+                <div class="prize-item rank-2">
+                    <div class="medal">2등</div>
+                    <div class="prize-label">백화점 상품권</div>
+                    <div class="prize-amount">20만 원</div>
+                </div>
+                <div class="prize-item rank-3">
+                    <div class="medal">3등</div>
+                    <div class="prize-label">백화점 상품권</div>
+                    <div class="prize-amount">10만 원</div>
+                </div>
+            </div>
+        </section>
+
+        <section class="card">
+            <div class="gift-banner">🎁 방문만 해도 선물을 드립니다!</div>
+            <div class="gift-grid">
+                <div class="gift-item">
+                    <div class="gift-emoji">🐑</div>
+                    <div class="gift-name">양의 해 맞이 키링</div>
+                </div>
+                <div class="gift-item">
+                    <div class="gift-emoji">🧻</div>
+                    <div class="gift-name">근하신년 캔티슈</div>
+                </div>
+            </div>
+        </section>
+
+        <section class="card">
+            <div class="section-title">📱 참여 방법 (1분 완료!)</div>
+            <ul class="step-list">
+                <li><span class="step-num">1</span> 방문 선물 수령 후 담당 FP와 인증사진 촬영</li>
+                <li><span class="step-num">2</span> 아래 새해 이벤트 응모 정보 입력 및 사진 첨부</li>
+                <li><span class="step-num">3</span> 응모 완료! 추첨 결과 기다리기</li>
+            </ul>
+        </section>
+
+        <section class="card">
+            <div class="section-title">📝 새해 이벤트 응모하기</div>
+
+            <div class="form-group">
+                <label for="user-name">고객명 <span class="required-badge">필수</span></label>
+                <input type="text" id="user-name" class="info-input" placeholder="성함을 입력하세요">
+            </div>
+
+            <div class="form-group">
+                <label for="user-phone">연락처 <span class="required-badge">필수</span></label>
+                <input type="tel" id="user-phone" class="info-input" placeholder="연락처를 입력하세요 (- 제외 숫자만)">
+            </div>
+
+            <div class="form-group">
+                <label for="user-branch">소속 지점 선택 <span class="required-badge">필수</span></label>
+                <select id="user-branch" class="info-input">
+                    <option value="">지점을 선택해 주세요</option>
+                    <option value="원화">원화지점</option>
+                    <option value="효목">효목지점</option>
+                    <option value="경산">경산지점</option>
+                    <option value="청구">청구지점</option>
+                    <option value="황금">황금지점</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label for="user-fp">담당 FP 성명 <span class="required-badge">필수</span></label>
+                <input type="text" id="user-fp" class="info-input" placeholder="담당 FP의 이름을 입력하세요">
+            </div>
+
+            <div class="form-group" style="margin-top: 18px;">
+                <label>📷 방문 선물 수령 인증사진 업로드 <span class="required-badge">필수</span></label>
+                <p class="upload-hint">담당 FP와 함께 새해 선물을 들고 찍은 인증사진을 올려주세요.</p>
+                <div class="file-dummy" onclick="document.getElementById('user-photo').click()">
+                    <span id="upload-text">📁 사진 선택 또는 카메라 촬영</span>
+                    <input type="file" id="user-photo" accept="image/*" style="display:none;" onchange="previewImage(this)">
+                    <img id="photo-preview" src="" alt="인증사진 미리보기">
+                    <span id="photo-change-hint">사진을 변경하려면 여기를 다시 눌러주세요</span>
+                </div>
+            </div>
+
+            <div class="privacy-box">
+                <div class="privacy-terms">
+                    <strong>[개인정보 수집 및 이용 동의]</strong><br>
+                    1. 수집·이용 목적: 2027 정미년 새해맞이 고객 감사 이벤트 응모 접수, 본인 확인, 경품 추첨 및 발송, 상담 안내<br>
+                    2. 수집 항목: 고객명, 연락처, 소속 지점명, 담당 FP 성명, 인증사진<br>
+                    3. 보유 및 이용 기간: 이벤트 종료 및 경품 지급 완료 후 즉시 파기 (단, 관계 법령에 따라 보존할 필요가 있는 경우 해당 기간 보관)<br>
+                    4. 동의 거부 권리: 개인정보 수집·이용에 동의를 거부할 수 있으나, 미동의 시 이벤트 응모 및 경품 추첨 대상에서 제외됩니다.
+                </div>
+                <label class="privacy-check-label">
+                    <input type="checkbox" id="privacy-check">
+                    <span>[필수] 개인정보 수집 및 이용에 동의합니다.</span>
+                </label>
+            </div>
+
+            <button class="btn-submit" id="submit-btn" onclick="submitEvent()">새해 이벤트 응모하기 🐑</button>
+        </section>
+
+        <section class="card">
+            <div class="section-title">🔍 나의 응모내역 확인하기</div>
+            <div class="form-group">
+                <input type="text" id="search-name" class="info-input" placeholder="응모하신 성함 입력" style="margin-bottom: 8px;">
+                <input type="tel" id="search-phone" class="info-input" placeholder="전화번호 입력 (- 제외 숫자만)">
+            </div>
+            <button class="btn-search" onclick="searchMyEntry()">응모 내역 조회 🔎</button>
+        </section>
+
+        <div class="event-meta">
+            <div>• <strong>이벤트 기간:</strong> 26년 12월 28일(월) ~ 27년 1월 15일(금)</div>
+            <div>• <strong>당첨자 발표:</strong> 추첨 후 개별 안내</div>
+            <div>• <strong>문의:</strong> 담당 FP에게 문의해 주세요.</div>
+        </div>
+
+        <footer>
+            <div class="org-name">교보생명 수성지원단</div>
+            <div class="copyright">Copyright by Kyobo Life Insurance Co., Ltd.</div>
+        </footer>
+    </div>
+
+    <div id="loading-modal" class="loading-overlay">
+        <div class="loading-box">🔄 조회 중...</div>
+    </div>
+
+    <script>
+        const GOOGLE_WEB_APP_URL = "https://script.google.com/macros/s/AKfycbxussVrlDe36ThvS4H62DpAtNwt_mJNNkDNRRYtK_YSXypEjIy0bUkvOWHfqD3j46UctQ/exec";
+
+        let base64ImageData = "";
+        let isImageProcessing = false;
+
+        function previewImage(input) {
+            const file = input.files[0];
+            if (!file) return;
+
+            if (!file.type.startsWith('image/')) {
+                alert('이미지 파일만 업로드할 수 있습니다.');
+                input.value = '';
+                return;
+            }
+
+            isImageProcessing = true;
+            const reader = new FileReader();
+            reader.onload = function(e) {
+                const originalDataUrl = e.target.result;
+                const img = new Image();
+                img.onload = function() {
+                    const maxSize = 1280;
+                    let width = img.width;
+                    let height = img.height;
+
+                    if (width > maxSize || height > maxSize) {
+                        if (width > height) {
+                            height = Math.round((height * maxSize) / width);
+                            width = maxSize;
+                        } else {
+                            width = Math.round((width * maxSize) / height);
+                            height = maxSize;
+                        }
+                    }
+
+                    const canvas = document.createElement('canvas');
+                    canvas.width = width;
+                    canvas.height = height;
+                    const ctx = canvas.getContext('2d');
+                    ctx.drawImage(img, 0, 0, width, height);
+
+                    base64ImageData = canvas.toDataURL('image/jpeg', 0.8);
+                    showPreview(base64ImageData);
+                    isImageProcessing = false;
+                };
+                img.onerror = function() {
+                    base64ImageData = originalDataUrl;
+                    showPreview(base64ImageData);
+                    isImageProcessing = false;
+                };
+                img.src = originalDataUrl;
+            };
+            reader.readAsDataURL(file);
+        }
+
+        function showPreview(src) {
+            const preview = document.getElementById('photo-preview');
+            preview.src = src;
+            preview.style.display = 'block';
+            document.getElementById('upload-text').style.display = 'none';
+            document.getElementById('photo-change-hint').style.display = 'block';
+        }
+
+        function submitEvent() {
+            const name = document.getElementById('user-name').value.trim();
+            const phone = document.getElementById('user-phone').value.replace(/[^0-9]/g, '');
+            const branch = document.getElementById('user-branch').value;
+            const fpName = document.getElementById('user-fp').value.trim();
+            const privacyChecked = document.getElementById('privacy-check').checked;
+
+            if (!name || !phone) { alert('고객명과 연락처를 정확히 입력해 주세요.'); return; }
+            if (!branch) { alert('소속 지점을 선택해 주세요.'); return; }
+            if (!fpName) { alert('담당 FP 성명을 입력해 주세요.'); return; }
+            if (isImageProcessing) { alert('사진을 불러오는 중입니다. 잠시 후 다시 눌러주세요.'); return; }
+            if (!base64ImageData) { alert('🚫 인증 사진이 누락되었습니다. 선물 수령 인증사진을 꼭 등록해 주세요.'); return; }
+            if (!privacyChecked) {
+                alert('⚠️ 개인정보 수집 및 이용에 동의하셔야 이벤트 응모가 가능합니다.');
+                return;
+            }
+
+            const now = new Date();
+            const formattedTime = `${now.getFullYear()}-${String(now.getMonth() + 1).padStart(2, '0')}-${String(now.getDate()).padStart(2, '0')} ${String(now.getHours()).padStart(2, '0')}:${String(now.getMinutes()).padStart(2, '0')}`;
+
+            const submitBtn = document.getElementById('submit-btn');
+            submitBtn.disabled = true;
+            submitBtn.innerText = "전송 중... ⏳";
+
+            const payload = {
+                action: "submit",
+                data: {
+                    timestamp: formattedTime,
+                    name: name,
+                    phone: phone,
+                    branch: branch,
+                    fp: fpName,
+                    photo: base64ImageData
+                }
+            };
+
+            fetch(GOOGLE_WEB_APP_URL, { method: "POST", body: JSON.stringify(payload) })
+            .then(res => res.json())
+            .then(response => {
+                if (response.result === "success") {
+                    alert(`🎉 응모가 성공적으로 완료되었습니다!\n\n${name} 고객님, 새해 복 많이 받으시고\n풍성한 경품 행운의 주인공이 되시길 기원합니다!`);
+                    location.reload();
+                } else if (response.result === "duplicate") {
+                    alert(`이미 이벤트에 응모하셨습니다.\n\n[이전 접수 내역]\n• 접수일시: ${response.timestamp}\n• 소속지점: ${response.branch || branch}\n• 담당 FP: ${response.fp}\n\n소중한 응모 내역이 안전하게 보관 중입니다.`);
+                    submitBtn.disabled = false;
+                    submitBtn.innerText = "새해 이벤트 응모하기 🐑";
+                } else {
+                    alert("처리 중 오류가 발생했습니다. 잠시 후 다시 시도해 주세요.");
+                    submitBtn.disabled = false;
+                    submitBtn.innerText = "새해 이벤트 응모하기 🐑";
+                }
+            })
+            .catch(() => {
+                alert("서버 연결에 실패했습니다. 네트워크 상태를 확인해 주세요.");
+                submitBtn.disabled = false;
+                submitBtn.innerText = "새해 이벤트 응모하기 🐑";
+            });
+        }
+
+        function searchMyEntry() {
+            const sName = document.getElementById('search-name').value.trim();
+            const sPhone = document.getElementById('search-phone').value.replace(/[^0-9]/g, '');
+            if (!sName || !sPhone) { alert("이름과 전화번호를 모두 입력해 주세요."); return; }
+
+            const loadingModal = document.getElementById('loading-modal');
+            loadingModal.style.display = 'flex';
+
+            fetch(GOOGLE_WEB_APP_URL, {
+                method: "POST",
+                body: JSON.stringify({ action: "search", name: sName, phone: sPhone })
+            })
+            .then(res => res.json())
+            .then(response => {
+                loadingModal.style.display = 'none';
+                if (response.result === "found") {
+                    alert(`✨ ${sName} 고객님의 응모 내역입니다 ✨\n\n• 접수일시: ${response.timestamp}\n• 소속지점: ${response.branch || '미확인'}\n• 담당 FP: ${response.fp}\n\n정상 접수되어 경품 추첨 대상에 포함되었습니다.`);
+                } else {
+                    alert("일치하는 응모 내역이 없습니다. 이름과 전화번호를 확인해 주세요.");
+                }
+            })
+            .catch(() => {
+                loadingModal.style.display = 'none';
+                alert("조회 중 오류가 발생했습니다. 잠시 후 다시 시도해 주세요.");
+            });
+        }
+    </script>
+</body>
+</html>
